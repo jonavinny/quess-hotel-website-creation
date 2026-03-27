@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Hotel Website</title>
+        <!--Bootstrap -->
+        <link
+            href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+            rel="stylesheet"
+            integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+            crossorigin="anonymous">
+
+    </head>
+    <body>
+        <!-- css -->
+        <link rel="stylesheet" href="hotel.css">
+
+    </head>
+
+    <body>
+        <!-- html -->
+
+        <!-- NAVBAR -->
+        <nav
+            class="navbar navbar-expand-lg navbar-dark ">
+            <div class="container">
+                <div class="nav-img">
+                    <img src="images/quess image.jpg" alt
+                        width="120px ">
+                </div>
+                <a class="navbar-brand" href="#">QUESS_HOTEL</a>
+
+                <button class="navbar-toggler" data-bs-toggle="collapse"
+                    data-bs-target="#menu">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="menu">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link"
+                                href="#">Home</a></li>
+                        <li class="nav-item"><a class="nav-link"
+                                href="#rooms">Rooms</a></li>
+                        <li class="nav-item"><a class="nav-link"
+                                href="#gallery">Gallery</a></li>
+                        <li class="nav-item"><a class="nav-link"
+                                href="#booking">Booking</a></li>
+                        <li class="nav-item"><a class="nav-link"
+                                href="#reviews">Reviews</a></li>
+
+                        <div class="search_btn">
+
+                            <input type="search" class="form-control mb-2"
+                                placeholder="BOOK">
+                            <button
+                                class="btn btn-dark w-100">Search</button>
+                        </div>
+
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Welcome to Quess Hotel</h1>
+                <p><h2 class="headline">In Our
+                        <span class="sp">Q</span>uess Hotel</h2><br> You Get
+                    into a hotel room,
+                    you
+                    lock
+                    the
+                    dor, and you Know there is a secrecy, there is a luxury,
+                    there is fantasy, there is comfort,There is <reassurance
+                        class="h2">reassurance.</reassurance></p>
+
+            </div>
+        </section>
+
+        <section class="container my-5" id="rooms">
+            <h2 class="text-center mb-4">Our Rooms</h2>
+            <div class="row">
+
+                <div class="col-md-4">
+                    <div class="card room-card">
+                        <img
+                            src="images/visualsofdana-T5pL6ciEn-I-unsplash (1).jpg"
+                            class="card-img-top">
+                        <div class="card-body">
+                            <h5>Deluxe Room</h5>
+                            <p class="amount">₹3000 / night</p>
+                            <button class="btn btn-warning">Book</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card room-card">
+                        <img
+                            src="images/photo-1618773928121-c32242e63f39.jpg">
+                        <div class="card-body">
+                            <h5>Suite</h5>
+                            <p class="amount">₹5000 / night</p>
+                            <button class="btn btn-warning">Book</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card room-card">
+                        <img
+                            src="images/point3d-commercial-imaging-ltd-5BV56SdvLmo-unsplash.jpg">
+                        <div class="card-body">
+                            <h5>Standard Room</h5>
+                            <p class="amount">₹2000 / night</p>
+                            <button class="btn btn-warning">Book</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="container my-5" id="gallery" padding="20px">
+            <h2 class="text-center mb-4">Gallery</h2>
+
+            <div id="carouselExample" class="carousel slide">
+                <div class="carousel-inner">
+
+                    <div class="carousel-item active">
+                        <img src="images/hotel_main img.jpg"
+                            class="d-block w-100 h-100 ">
+                    </div>
+
+                    <div class="carousel-item">
+                        <img src="images/hotel_pi2.jpg"
+                            class="d-block w-100 h-100 ">
+                    </div>
+
+                    <div class="carousel-item">
+                        <img
+                            src="images/hotel_pic3.jpg"
+                            class="d-block w-100 h=100 ">
+                    </div>
+
+                </div>
+
+                <button class="carousel-control-prev"
+                    data-bs-target="#carouselExample" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon"></span>
+                </button>
+
+                <button class="carousel-control-next"
+                    data-bs-target="#carouselExample" data-bs-slide="next">
+                    <span class="carousel-control-next-icon"></span>
+                </button>
+
+            </div>
+        </section>
+
+        <section class="container my-5" id="booking">
+            <h2 class="text-center mb-4">Book Your Stay</h2>
+
+            <form>
+                <div class="row">
+                    <div class="col-md-6">
+                        <input type="text" class="form-control mb-3"
+                            placeholder="Name">
+                    </div>
+
+                    <div class="col-md-6">
+                        <input type="email" class="form-control mb-3"
+                            placeholder="Email">
+                    </div>
+
+                    <div class="col-md-6">
+                        <input type="date" class="form-control mb-3">
+                    </div>
+
+                    <div class="col-md-6">
+                        <input type="date" class="form-control mb-3">
+                    </div>
+
+                    <div class="col-md-12">
+                        <select class="form-control mb-3">
+                            <option>Deluxe Room</option>
+                            <option>Suite</option>
+                            <option>Standard Room</option>
+                        </select>
+                    </div>
+
+                    <div class="col-md-12">
+                        <button class="btn btn-dark w-100">Confirm
+                            Booking</button>
+                    </div>
+                </div>
+            </form>
+        </section>
+
+        <section class="container my-5" id="reviews">
+            <h2 class="text-center mb-4">Guest Reviews</h2>
+
+            <div class="review"> super</div>
+            <div class="review"> clean and green rooms</div>
+            <div class="review"> staff is very good</div>
+
+        </section>
+
+        <footer class="bg-dark text-white text-center p-3">
+            <p>© 2026 Quess Hotel</p>
+        </footer>
+
+        <script
+            src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    </body>
+</html>

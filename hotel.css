@@ -1,0 +1,105 @@
+.navbar{
+    background-image: url(images/vintage-grunge-blue-concrete-texture-studio-wall-background-with-vignette.jpg);
+    
+    width: 100%;
+}
+
+.headline{
+    color:#32a881;
+}
+.sp{
+    color:red;
+    font-size: 50px;
+}
+
+
+
+
+
+
+.hero {
+    background-image: url(images/point3d-commercial-imaging-ltd-5BV56SdvLmo-unsplash.jpg);
+    background-size: cover;
+    height: 80vh;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.search_btn{
+    display: flex;
+    align-items: center;
+    margin-left:70px;
+    
+    
+}
+
+.search_btn button{
+    padding: 8px;
+    display: flex;
+    margin-right: 20px;
+}
+.amount:hover{
+    color: rgb(194, 17, 17);
+    cursor: pointer;
+    
+}
+
+.nav-img{
+    padding: 20px;
+    justify-content: space-between;
+    border-radius: 20px;
+    border-color: #32a881;
+    box-sizing: border-box;
+    justify-content: space-between;
+    animation-name:nav-img;
+    animation-duration: 3.5s ;
+    animation-timing-function:ease-in-out;
+    animation-delay: 0;
+    animation-iteration-count: infinite;
+
+
+}
+
+@keyframes nav-img {
+   
+            0%{
+                transform: translate(0,0);
+                
+            }
+            25%{
+                transform: translate(20px,0);
+            }
+        }
+
+.hero::before {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 80vh;
+    background: rgba(0,0,0,0.5);
+    padding: 25px;
+    justify-content: space-between;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    
+}
+
+/* Rooms */
+.room-card img {
+    height: 200px;
+    object-fit: cover;
+}
+
+/* Reviews */
+.review {
+    background: #f8f9fa;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
